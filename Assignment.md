@@ -30,8 +30,8 @@ A Graphics Processing Unit (GPU) is a specialized electronic circuit designed to
 ## CONCLUSION:##
 In conclusion, GPUs are highly specialized processors designed to handle complex graphics rendering and computational tasks through parallel processing. Their architecture, consisting of numerous smaller cores, enables them to execute many operations simultaneously, making them exceptionally efficient for tasks that involve large-scale data processing. The graphics pipeline, comprising stages such as vertex processing, rasterization, and fragment processing, illustrates the sophisticated process of transforming 3D models into 2D images on screens. Shaders play a crucial role in adding detail and realism to graphics by allowing programmable customization of each pixel and vertex.Additionally, GPUs' dedicated memory management through VRAM ensures rapid access and manipulation of graphical data. Beyond graphics, modern GPUs extend their utility to general-purpose computing, supporting a wide range of applications in scientific research, machine learning, and data analysis. Through interfaces provided by graphics APIs and optimized by drivers, GPUs seamlessly integrate with software to deliver high-performance computing capabilities.
  ### Team Member 1 : SUSHMITHA K
-Team Member 2 : PRIYA T
-Team Member 3 : SOUNDARYA J### 
+### Team Member 2 : PRIYA T
+### Team Member 3 : SOUNDARYA J
 
 
 
